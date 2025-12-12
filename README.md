@@ -184,7 +184,7 @@ Mengilustrasikan tahap **Load (L)**, yaitu memuat data hasil transformasi ke dal
 
 
 **Hasil**
-![Kode hasil load](Hasil/Kode_tahap_load.png)
+![Kode hasil load](Hasil/kode_tahap_load.png)
 
 
 **Konsep yang dipelajari:**
@@ -192,21 +192,6 @@ Mengilustrasikan tahap **Load (L)**, yaitu memuat data hasil transformasi ke dal
 - Membuat koneksi ke MySQL dengan `SQLAlchemy`
 - Menggunakan `to_sql` untuk load data dari `pandas` ke tabel database
 - Parameter `if_exists` (`replace` vs `append`)
-
-**Persiapan sebelum menjalankan:**
-
-1. Pastikan MySQL sudah terinstal & berjalan.
-2. Buat database:
-
-   ```sql
-   CREATE DATABASE db_datawarehouse;
-   ```
-
-3. Sesuaikan:
-   - `user` (mis. `root`)
-   - `password` (jika ada)
-   - `host` (default `localhost`)
-   - nama database (di sini: `db_datawarehouse`)
 
 ---
 
@@ -249,7 +234,7 @@ Menunjukkan cara mengambil data dari web (HTML) dan menyimpannya ke file teks.
   ```fileciteturn1file5  
 
 **Hasil**
-![Web_Scraping_Dengan_Python](Hasil/Web_Scraping_Dengan_Python)
+![Web_Scraping_Dengan_Python](Hasil/Web_Scraping_Dengan_Python.png)
 
 **Konsep yang dipelajari:**
 
