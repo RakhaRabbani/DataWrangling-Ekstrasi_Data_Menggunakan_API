@@ -41,15 +41,7 @@ Install semua dependensi:
 ```bash
 pip install pandas sqlalchemy pymysql requests beautifulsoup4 flask
 ```
-
-Atau dengan `conda`:
-
-```bash
-conda install pandas sqlalchemy pymysql requests beautifulsoup4 flask
-```
-
 ---
-
 
 ## Gambaran Besar
 
